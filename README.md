@@ -125,7 +125,7 @@ smartbiz360/
 │   ├── src/              # (Existing React app structure)
 │   └── ...
 ├── docker-compose.yml
-└── README.md
+│   └── README.md
 ```
 
 ## Getting Started
